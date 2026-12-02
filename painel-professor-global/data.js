@@ -57,8 +57,8 @@ const CHECKLIST = [
     itens: [
       {
         texto: "Segurança do pagamento validada e testada ponta a ponta",
-        feito: false,
-        nota: "Comprovado no ambiente de teste do Mercado Pago, com o aviso real entregue ao site: aviso sem assinatura válida é recusado; aviso verdadeiro é aceito e um pagamento aprovado libera o acesso sozinho; pedido ainda não pago não libera nada; pedido cancelado marca o pagamento como falho; e, se um aviso se perder, a conferência de pendentes recupera o pagamento. Falta observar o estado de pedido expirado: o ambiente de teste não expirou nenhum pedido em mais de 10 minutos de espera, então é preciso conferir de novo (o código já trata expirado como falho e tem teste automático). O teste também não cobre a conta de pagamento da empresa.",
+        feito: true,
+        nota: "Comprovado no ambiente de teste do Mercado Pago, com o aviso real entregue ao site: aviso sem assinatura válida é recusado; aviso verdadeiro é aceito e um pagamento aprovado libera o acesso sozinho; pedido ainda não pago não libera nada; pedido cancelado e Pix vencido marcam o pagamento como falho; e, se um aviso se perder, a conferência de pendentes recupera o pagamento. O teste não cobre a conta de pagamento da empresa: antes de cobrar de verdade é preciso trocar as credenciais, recadastrar o aviso automático e repetir o roteiro de testes.",
       },
       {
         texto: "Catálogo de cursos migrado do arquivo estático para o banco de dados",
