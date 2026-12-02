@@ -4,7 +4,7 @@
 const PROJECT = {
   nome: "Professor Global",
   subtitulo: "Redesign visual, pagamento seguro e catálogo dinâmico ao longo de 5 meses.",
-  atualizadoEm: "2026-11-13", // formato AAAA-MM-DD, mude toda vez que atualizar
+  atualizadoEm: "2026-12-02", // formato AAAA-MM-DD, mude toda vez que atualizar
 };
 
 const CHECKLIST = [
@@ -67,8 +67,8 @@ const CHECKLIST = [
       },
       {
         texto: "Tutor de IA ativado e testado",
-        feito: false,
-        nota: "Já feito: limites de uso por aluno, registro de consumo e validação dos pedidos, testados com um simulador. Falta a chave da OpenAI e o teste com o serviço real; o limite final depende de quem paga o uso.",
+        feito: true,
+        nota: "Testado com um provedor de IA real, em plano gratuito de teste, no site de teste: dúvida sobre a aula, explicação de questão, tutor de matemática, geração de exercícios e aula gerada na hora a partir de um PDF, todos funcionando, com o consumo registrado e a tela de uso conferida. O limite de perguntas por aluno foi comprovado: a pergunta seguinte é bloqueada com um aviso claro. A qualidade das respostas varia com o modelo: o gerador de exercícios errou o gabarito em alguns casos e o tutor chegou a inventar uma figura que não estava no texto; as instruções foram ajustadas depois dos testes, mas o resultado depende do modelo escolhido. Dependem do cliente: o provedor e o modelo finais e o limite por aluno, que definem o custo.",
       },
     ],
   },
